@@ -1,0 +1,6 @@
+﻿Stratum,Population,Expected error (%),Std deviation,Risk
+Seongnam A,240,3,1.2,High
+성남서고 B,180,3,1.0,Medium
+Seongnam C,120,2,0.9,Medium
+Osong,90,2,0.8,Low
+Server room,60,1,0.6,High

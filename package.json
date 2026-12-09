@@ -1,0 +1,13 @@
+{
+  "name": "sampleplan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sampleplan — 층별 모집단에서 표본 크기·층 배분·추출 번호를 계산하고 설계의 구멍을 여덟 신호로 판정한다 (정적 페이지, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  }
+}
